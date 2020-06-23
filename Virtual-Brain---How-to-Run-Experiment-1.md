@@ -10,4 +10,19 @@ The `VirtualBrain.py` script needs to be run once for each subject. The script w
 
 ![Subject Code](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/subject_code.png)
 
-The order of lessons is determined by the PID. There are 4 orders total. Each lesson begins with a practice room, followed by the lesson itself. The script will display which section of the lesson is about to begin, and which display (**PC** monitor or **Oculus** headset) it will run on. When the participant is ready, press **Enter** to begin.
+The order of lessons is determined by the PID. There are 4 orders total. Each lesson begins with a practice room, followed by the lesson itself. The script will display which section of the lesson is about to begin, and which display (**PC** monitor or **Oculus** headset) it will run on. When the participant is ready, press **Enter** to launch the lesson.
+
+![Begin PC practice](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/practice.png)
+
+![Practice room](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/practice_room.png)
+
+Each section of the lesson starts paused. Press **Spacebar** to begin.
+
+After each section is finished, the script will ready the next section. Again, press enter when ready.
+
+![Begin PC lesson](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/lesson.png)
+
+This will continue with the next lesson on the next platform
+
+![Begin Oculus practice](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/vr_practice.png)
+
