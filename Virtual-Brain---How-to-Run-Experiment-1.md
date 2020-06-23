@@ -16,7 +16,7 @@ The order of lessons is determined by the PID. There are 4 orders total. Each le
 
 ![Practice room](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/practice_room.png)
 
-Each section of the lesson starts paused. Press **Spacebar** to begin.
+Each section of the lesson starts paused. Press **Spacebar** to begin. When the participant has reached the end of the lesson, press **Escape** to exit the lesson.
 
 After each section is finished, the script will ready the next section. Again, press enter when ready.
 
