@@ -1,6 +1,6 @@
 **Virtual Brain Looking Glass Guide**
 
-To run the Virtual Brain on the Looking Glass, you will need the Looking Glass display, Leap Motion sensor, and a touchscreen display. The setup should be similar to what is pictured below.
+To run the Virtual Brain on the Looking Glass, you will need a Looking Glass display, Leap Motion sensor, and a touchscreen display. The setup should be similar to what is pictured below.
 
 ![Looking Glass display and touchscreen display](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/LookingGlass/lkg_and_monitor.jpg)
 
