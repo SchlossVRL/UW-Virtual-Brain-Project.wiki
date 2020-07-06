@@ -16,7 +16,7 @@ The Leap Motion should be able to see hands anywhere within the black taped area
 
 Simply run **VirtualBrain.exe** from the build folder to start the program.
 
-![Subject number screen](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/LookingGlass/subject_code.jpg)
+![Subject number screen](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/LookingGlass/subject_code.png)
 
 The first screen will ask you to enter the subject number. Touch the white box and type in the number on the keyboard. Touch **Done** when you are ready for the test to start.
 
@@ -46,7 +46,7 @@ The menu contains the following sections:
 
 After each test, there may be a questionnaire. Participants simply need to touch their answers on the screen. The last questionnaire contains a text box. Participants should touch this text box, then type their answers on the keyboard.
 
-![Continue screen](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/LookingGlass/continue.jpg)
+![Continue screen](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/LookingGlass/continue.png)
 
 After each test is over, a screen will show up telling the participants to say they are done. Leave the program on this screen until it is time to start the next test. The experimenter should press the Continue button when ready.
 
