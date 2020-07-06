@@ -26,3 +26,4 @@ This will continue with the next lesson on the next platform
 
 ![Begin Oculus practice](https://github.com/SchlossVRL/UW-Virtual-Brain-Project/blob/master/Images/vr_practice.png)
 
+After all lessons are done, the experiment is over!
